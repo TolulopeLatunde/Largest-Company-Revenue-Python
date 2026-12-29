@@ -1,8 +1,14 @@
 # Largest-Company-Revenue-Python
 
-This repository contains Jupyter notebooks demonstrating web scraping techniques using Python. The project extracts data of largest companies by revenue from websites, processes the content, and saves it in structured formats like CSV, and JSON for further analysis. The scraping is carried out using libraries such as BeautifulSoup, and requests, making it suitable for both static and dynamic web pages.
+Offline analysis of the existing scraped company revenue snapshot, with rank validation, explicit USD-million units and industry totals. The original scraping notebook is preserved. The new workflow does not contact external websites. The snapshot is not current market data; industry totals cover listed companies only. Source licensing, date and comparability require verification. Requests and BeautifulSoup alone do not execute dynamic JavaScript.
 
-Files:
-1. Company_Revenue.ipynb
-2. Company_Revenue.csv
-3. Company_Revenue.json
+## Reproduce
+
+Requires Python 3.12; no external dependencies.
+
+```sh
+python analyse.py
+python -m unittest discover -s tests
+```
+
+Automated checks run on GitHub Actions. Original exploratory assets are retained.
