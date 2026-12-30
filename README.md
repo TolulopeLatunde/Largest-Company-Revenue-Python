@@ -1,8 +1,8 @@
-# Largest-Company-Revenue-Python
+# Company revenue analysis with Python
 
-Offline analysis of the existing scraped company revenue snapshot, with rank validation, explicit USD-million units and industry totals. The original scraping notebook is preserved. The new workflow does not contact external websites. The snapshot is not current market data; industry totals cover listed companies only. Source licensing, date and comparability require verification. Requests and BeautifulSoup alone do not execute dynamic JavaScript.
+I started with a web-scraping notebook, then built an offline analysis of the saved company revenue data. The script checks ranks and aggregates revenue in USD millions by industry. The totals only cover companies in the file. Before reusing the dataset, check the source date, licence and whether the figures are comparable.
 
-## Reproduce
+## Run the analysis
 
 Requires Python 3.12; no external dependencies.
 
@@ -11,4 +11,4 @@ python analyse.py
 python -m unittest discover -s tests
 ```
 
-Automated checks run on GitHub Actions. Original exploratory assets are retained.
+GitHub Actions runs the same checks.
